@@ -14,3 +14,11 @@ ffmpegでの使用例：
   
 EXIFがリセットされますので、必要なら、exiftoolなどでオリジナルからコピーしてください。  
 `exiftool -overwrite_original -TagsFromFile DSC00001.JPG -all:all -Orientation= DSC00001_LUT.JPG`
+
+## Windowsアプリ版
+LUTを写真に一括適用できるWindowsアプリ「Cult Chrome」をMicrosoft Storeで公開しています（無料）。  
+Cult Chrome LUTを同梱し、任意の.cube LUTにも切り替えられます。フォルダごとの一括適用、適用強度の調整、EXIFの保持に対応しています。
+
+- Microsoft Store: https://apps.microsoft.com/detail/9N35S0SB7F0S
+- 紹介ページ: https://m55.jp/cult-chrome/
+- winget: `winget install --id 9N35S0SB7F0S --source msstore`
