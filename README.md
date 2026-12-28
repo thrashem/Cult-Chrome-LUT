@@ -1,5 +1,5 @@
 ## Cult Chrome LUT
-Cult Chrome LUTは、画像編集や動画編集アプリでの使用を想定したルックアップテーブル(LUT)です。  
+Cult Chrome LUTは、クラシッククローム風の色味を目指した自作の3D LUT（.cube）です。実際のカメラで撮ったサンプルをもとに、スタンダード設定との色の差を測って作成しました。スタンダード設定で撮ったJPEG写真に適用することを想定しています。画像編集・動画編集アプリでも使えます。 
 [Cult Chrome LUT](https://github.com/thrashem/Cult-Chrome-LUT/blob/main/CultChromeLUT.png)
   
 下記は適用サンプルです。  
