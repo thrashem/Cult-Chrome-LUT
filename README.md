@@ -1,6 +1,7 @@
 ## Cult Chrome LUT
-Cult Chrome LUTは、クラシッククローム風の色味を目指した自作の3D LUT（.cube）です。実際のカメラで撮ったサンプルをもとに、スタンダード設定との色の差を測って作成しました。スタンダード設定で撮ったJPEG写真に適用することを想定しています。画像編集・動画編集アプリでも使えます。 
-[Cult Chrome LUT](https://github.com/thrashem/Cult-Chrome-LUT/blob/main/CultChromeLUT.png)
+Cult Chrome LUTは、クラシッククローム風の色味を目指した自作の3D LUT（.cube）です。実際のカメラで撮ったサンプルをもとに、スタンダード設定との色の差を測って作成しました。スタンダード設定で撮ったJPEG写真に適用することを想定しています。画像編集・動画編集アプリでも使えます。   
+  
+  [Cult Chrome LUT](https://github.com/thrashem/Cult-Chrome-LUT/blob/main/CultChromeLUT.png)
   
 下記は適用サンプルです。  
 左から、Standard、Classic Chrome、StandardにCult Chromeを適用したものです。  
