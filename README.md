@@ -21,3 +21,21 @@ Cult Chrome LUTを同梱し、任意の.cube LUTにも切り替えられます�
 - Microsoft Store: https://apps.microsoft.com/detail/9N35S0SB7F0S
 - 紹介ページ: https://m55.jp/cult-chrome/
 - winget: `winget install --id 9N35S0SB7F0S --source msstore`
+
+## おまけLUT
+
+同じリポジトリに、おまけのLUTも置いています。作例はnoteの記事に載せています。
+
+- [クラシッククローム風LUT「Cult Chrome」を作りました（note）](https://note.com/seullaesi/n/nc11cca1f7cf3)
+
+### Vivid Chrome LUT（`VividChromeLUT.cube`）
+
+彩度とコントラストを強めた、こってりした色味です。
+
+### Cult Neg LUT（`CultNegLUT.cube`）
+
+クラシックネガ風に、硬い階調で色ごとに濃淡を付けたものです。
+
+### Monochrome LUT（`MonochromeLUT.cube`）
+
+硬調なモノクロです。100%で完全なモノクロ、70%だと色が少し残って退色したような効果になります。
